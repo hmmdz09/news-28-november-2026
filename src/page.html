@@ -7,7 +7,7 @@ body{background:#f7f2e7;color:#151515;font-family:"Segoe UI",Arial,sans-serif;pa
 .top{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border-bottom:2.5px solid #151515;padding-bottom:3px}
 .top .red{color:#c0161c}
 .mast{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:4px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:56px;line-height:.92;font-weight:900;letter-spacing:-.02em}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:58px;line-height:.92;font-weight:900;letter-spacing:-.02em}
 h1 span{color:#c0161c}
 .stamp{border:3px solid #c0161c;padding:2px 8px 3px;text-align:center;flex:0 0 auto}
 .stamp b{display:block;font-family:Georgia,serif;font-size:21px;line-height:1;color:#c0161c}
@@ -39,7 +39,7 @@ h1 span{color:#c0161c}
 .bot{margin-top:6px;border-top:2.5px solid #151515;padding-top:4px}
 .hd{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#c0161c;margin-bottom:3px}
 .also ol{list-style:none;columns:3;column-gap:14px}
-.also li{font-size:12.4px;line-height:1.19;break-inside:avoid;margin-bottom:0}
+.also li{font-size:11.7px;line-height:1.18;break-inside:avoid;margin-bottom:0}
 .also li .n{display:inline-block;width:15px;height:13px;border-radius:7px;color:#fff;font-size:8.5px;font-weight:800;text-align:center;line-height:13px;margin-right:3px;vertical-align:1px}
 .also li b{font-weight:800}
 .also li .s{color:#8d8474;font-size:9.5px}
@@ -71,7 +71,7 @@ h1 span{color:#c0161c}
 
 <!-- ============ BIG LEAD: HORMUZ / RIYADH ============ -->
 <div class="big">
-  <svg viewBox="0 0 994 196" preserveAspectRatio="none" style="height:186px;display:block" xmlns="http://www.w3.org/2000/svg">
+  <svg viewBox="0 0 994 196" preserveAspectRatio="none" style="height:206px;display:block" xmlns="http://www.w3.org/2000/svg">
     <rect width="994" height="196" fill="#0d1524"/>
     <circle cx="880" cy="30" r="11" fill="#e6e0cc" opacity=".5"/>
     <path d="M0 140 C120 126 220 138 330 130 C470 120 600 134 740 126 C860 120 930 128 994 122 V196 H0 Z" fill="#131f33"/>
@@ -118,7 +118,7 @@ h1 span{color:#c0161c}
 <!-- ============ TWO SECOND LEADS ============ -->
 <div class="lead2">
   <div class="card">
-    <svg viewBox="0 0 490 118" preserveAspectRatio="none" style="height:96px;display:block" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 490 118" preserveAspectRatio="none" style="height:110px;display:block" xmlns="http://www.w3.org/2000/svg">
       <rect width="490" height="118" fill="#141b23"/>
       <rect width="490" height="118" fill="#ff6a1e" opacity=".14"/>
       <circle cx="250" cy="96" r="70" fill="#ff7a24" opacity=".28"/>
@@ -144,7 +144,7 @@ h1 span{color:#c0161c}
     <div class="txt"><div class="kick eu">Kyiv · Rostov · Samara · Energy war</div><h2>Kyiv strikes two oil sites as drone attacks kill 10</h2><p>Ukraine's General Staff said the Novoshakhtinsk refinery and the Samara and Nurlino pumping stations were hit. Russian drones killed ten civilians; Kyiv restricted reporting on the damage. <span class="srcl">Pravda, Al Jazeera, Guardian</span></p></div>
   </div>
   <div class="card">
-    <svg viewBox="0 0 490 118" preserveAspectRatio="none" style="height:96px;display:block" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 490 118" preserveAspectRatio="none" style="height:110px;display:block" xmlns="http://www.w3.org/2000/svg">
       <rect width="490" height="118" fill="#a9c4cc"/>
       <circle cx="70" cy="24" r="13" fill="#e8eef0"/>
       <path d="M0 74 C110 68 200 78 300 72 C380 68 430 76 490 72 V118 H0 Z" fill="#6f8f98"/>
@@ -239,9 +239,7 @@ const briefs=[
 ['as','Bangkok','181 dead in southern Thailand','AP'],
 ['gl','Hormuz','Swimmer Lewis Pugh ends his anti-war strait swim','UN News'],
 ['am','Bridgetown','Memorial to the enslaved unveiled at Newton','UNESCO'],
-['af','Johannesburg','A bid to save baobabs dug up for export','AP'],
-['am','Caracas','A British envoy to discuss gold reserves','Rio Times'],
-['af','Lagos','ECOWAS and IOM fly home 180 stranded citizens','ECOWAS']];
+['af','Johannesburg','A bid to save baobabs dug up for export','AP']];
 const cnt={};for(const p of pins)cnt[p[1]]=(cnt[p[1]]||0)+1;
 for(const b of briefs)cnt[b[0]]=(cnt[b[0]]||0)+1;
 const nm={me:'Middle East',eu:'Europe',af:'Africa',am:'Americas',as:'Asia-Pacific',gl:'Global'};
